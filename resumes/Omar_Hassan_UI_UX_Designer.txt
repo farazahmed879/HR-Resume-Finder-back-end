@@ -1,0 +1,49 @@
+OMAR HASSAN
+UI/UX Designer
+
+Contact: omar.hassan@email.com | +92-333-5551234 | Islamabad, Pakistan
+Portfolio: omarhassan.design
+LinkedIn: linkedin.com/in/omarhassan
+
+PROFESSIONAL SUMMARY
+Creative UI/UX Designer with 5+ years of experience crafting intuitive and visually stunning digital experiences. Expert in user research, wireframing, prototyping, and design systems. Proficient in Figma, Adobe Creative Suite, and front-end development basics. Passionate about accessibility and user-centered design.
+
+SKILLS
+Design: UI Design, UX Research, Wireframing, Prototyping, Design Systems, Responsive Design
+Tools: Figma, Adobe XD, Sketch, Photoshop, Illustrator, After Effects, InVision
+Frontend: HTML5, CSS3, JavaScript basics, React basics
+Research: User Interviews, Usability Testing, A/B Testing, Heuristic Evaluation
+Methodologies: Design Thinking, Agile/Scrum, Lean UX
+
+WORK EXPERIENCE
+
+Lead UI/UX Designer | CreativeEdge Digital | Mar 2022 - Present
+- Redesigned the company's flagship SaaS product increasing user retention by 28%
+- Created a comprehensive design system with 200+ reusable components
+- Conducted user research with 50+ participants to inform product decisions
+- Led design sprints and collaborated closely with product managers and developers
+- Mentored 2 junior designers on best practices and design principles
+
+Senior UI Designer | PixelPerfect Agency | Jun 2020 - Feb 2022
+- Designed mobile and web applications for 15+ clients across fintech, healthcare, and e-commerce
+- Created high-fidelity prototypes and interactive mockups in Figma
+- Implemented responsive design patterns for cross-device compatibility
+- Developed brand identity packages including logos, color palettes, and typography
+
+UI Designer | StartupHub Co | Jan 2019 - May 2020
+- Designed user interfaces for 3 startup products from concept to launch
+- Conducted competitive analysis and created user personas
+- Collaborated with developers to ensure pixel-perfect implementation
+- Created motion design prototypes using After Effects
+
+EDUCATION
+Bachelor of Fine Arts in Graphic Design | NCA Lahore | 2014 - 2018
+
+CERTIFICATIONS
+- Google UX Design Professional Certificate
+- Nielsen Norman Group UX Certification
+- Figma Professional Certificate
+
+AWARDS
+- Best Mobile App Design - Pakistan Design Awards 2023
+- UX Innovation Award - Creative Summit 2022

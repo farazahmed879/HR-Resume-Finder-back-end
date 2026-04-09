@@ -1,0 +1,55 @@
+ALI SYED
+DevOps Engineer
+
+Contact: ali.syed@email.com | +92-345-1112233 | Rawalpindi, Pakistan
+LinkedIn: linkedin.com/in/alisyed
+GitHub: github.com/alisyed
+
+PROFESSIONAL SUMMARY
+Experienced DevOps Engineer with 5+ years of expertise in cloud infrastructure, CI/CD pipelines, and container orchestration. Strong background in automating deployment processes, managing Kubernetes clusters, and implementing infrastructure as code. AWS and Azure certified with a passion for reliability engineering.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS (EC2, ECS, EKS, Lambda, CloudFormation), Azure (AKS, DevOps, Functions), GCP
+Containers: Docker, Kubernetes, Helm, Podman
+CI/CD: Jenkins, GitHub Actions, GitLab CI, ArgoCD, CircleCI
+IaC: Terraform, Ansible, CloudFormation, Pulumi
+Monitoring: Prometheus, Grafana, ELK Stack, Datadog, New Relic
+Scripting: Bash, Python, Go, PowerShell
+Networking: Load Balancers, VPNs, DNS, CDN, SSL/TLS
+Databases: PostgreSQL, MySQL, MongoDB, Redis (administration and optimization)
+
+WORK EXPERIENCE
+
+Senior DevOps Engineer | CloudNine Solutions | Jan 2023 - Present
+- Architected and managed multi-region Kubernetes clusters serving 1M+ daily users
+- Reduced infrastructure costs by 35% through right-sizing and spot instance strategies
+- Implemented GitOps workflow using ArgoCD reducing deployment errors by 80%
+- Built observability platform using Prometheus, Grafana, and ELK Stack
+- Led incident response and established SLO/SLI frameworks achieving 99.95% uptime
+
+DevOps Engineer | InfraStack Technologies | May 2020 - Dec 2022
+- Automated infrastructure provisioning using Terraform managing 200+ AWS resources
+- Designed and implemented CI/CD pipelines for 30+ microservices
+- Migrated on-premise applications to AWS reducing operational overhead by 50%
+- Implemented secrets management using HashiCorp Vault
+- Conducted disaster recovery drills and maintained backup strategies
+
+Systems Administrator | NetSec Solutions | Jul 2018 - Apr 2020
+- Managed Linux and Windows server infrastructure (50+ servers)
+- Implemented monitoring and alerting using Nagios and Zabbix
+- Automated routine tasks using Bash and Python scripts
+- Configured firewalls, VPNs, and network security policies
+
+EDUCATION
+Bachelor of Science in Computer Engineering | NUST Islamabad | 2014 - 2018
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer - Professional
+- Certified Kubernetes Administrator (CKA)
+- Microsoft Azure Administrator Associate
+- HashiCorp Terraform Associate
+
+OPEN SOURCE CONTRIBUTIONS
+- Contributed to Kubernetes documentation
+- Maintainer of terraform-aws-modules community modules
+- Regular speaker at local DevOps meetups

@@ -1,0 +1,50 @@
+SARAH MALIK
+Data Scientist
+
+Contact: sarah.malik@email.com | +92-321-9876543 | Lahore, Pakistan
+LinkedIn: linkedin.com/in/sarahmalik
+
+PROFESSIONAL SUMMARY
+Results-driven Data Scientist with 4+ years of experience in machine learning, statistical modeling, and data analysis. Expertise in Python, TensorFlow, and big data technologies. Proven track record of delivering data-driven insights that improved business outcomes by 30%+.
+
+TECHNICAL SKILLS
+Languages: Python, R, SQL, Scala
+ML/AI: TensorFlow, PyTorch, Scikit-learn, Keras, NLP, Computer Vision
+Data Engineering: Apache Spark, Hadoop, Airflow, Kafka
+Visualization: Tableau, Power BI, Matplotlib, Plotly
+Databases: PostgreSQL, BigQuery, Snowflake, Cassandra
+Cloud: GCP (Vertex AI, BigQuery), AWS (SageMaker, Redshift)
+Tools: Jupyter, Git, Docker, MLflow, DVC
+
+WORK EXPERIENCE
+
+Senior Data Scientist | DataMinds Analytics | Apr 2023 - Present
+- Built recommendation engine using collaborative filtering increasing user engagement by 35%
+- Developed NLP pipeline for sentiment analysis processing 50K+ customer reviews daily
+- Led a team of 3 data scientists on customer churn prediction model (AUC: 0.92)
+- Implemented A/B testing framework for data-driven product decisions
+- Presented findings to C-level executives monthly
+
+Data Scientist | InsightPro Technologies | Aug 2021 - Mar 2023
+- Developed predictive models for customer lifetime value using XGBoost
+- Built automated ETL pipelines using Apache Airflow
+- Created interactive dashboards in Tableau for sales analytics
+- Reduced fraud detection false positives by 40% using ensemble methods
+
+Data Analyst | AnalytiQ Solutions | Jan 2020 - Jul 2021
+- Performed exploratory data analysis on large datasets (10M+ records)
+- Created statistical reports and visualizations for stakeholders
+- Automated reporting workflows using Python scripts
+
+EDUCATION
+Master of Science in Data Science | LUMS Lahore | 2018 - 2020
+Bachelor of Science in Mathematics | Punjab University | 2014 - 2018
+
+CERTIFICATIONS
+- Google Professional Data Engineer
+- TensorFlow Developer Certificate
+- AWS Certified Machine Learning - Specialty
+
+PUBLICATIONS
+- "Efficient Deep Learning for Urdu Text Classification" - IEEE Conference 2022
+- "Predicting Customer Churn in Telecom" - Journal of Data Science 2021
