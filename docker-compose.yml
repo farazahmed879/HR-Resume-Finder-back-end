@@ -1,0 +1,27 @@
+# ==========================================
+# Backend — Docker Compose (standalone)
+# ==========================================
+version: "3.8"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: resumeai-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.production
+    volumes:
+      - resume_data:/app/resumes
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  resume_data:
+    driver: local
